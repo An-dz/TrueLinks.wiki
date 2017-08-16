@@ -4,15 +4,15 @@ Sometimes it's not easy to spot if the scripts are working, browsers and the int
 
 I'll probably add later an option to easily spot if it's really working, but that's for later.
 
-## Checking Twitter
+## Checking Twitter & Disqus
 
-Twitter is the easiest to check, just hover over a link and see if the link leads to http://t.co/ instead of what is in the Tweet.
+They are the easiest to check, just hover over a link and see if the link leads to http://t.co/ instead of what is in the Tweet. Or to http://disq.us/ for Disqus.
 
 Remember that this script does not enlarge tiny urls, if the tweeter has posted a link that was minified this script won't change it. This script just removes the Twitter tracking.
 
-## Checking Facebook
+## Checking Facebook & Slack
 
-Facebook is trickier, they do a lot of crap to make sure you are fooled to think you are going directly to the link when in fact they are first tracking you.
+Facebook is trickier, they do a lot of crap to make sure you are fooled to think you are going directly to the link when in fact they are first tracking you. Slack uses a similar method.
 
 To check you need to right-click a link and click on an option called "Inspect", this will open a box in your browser where you can check the element. If it's not working you should see something like this:
 
