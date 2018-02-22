@@ -10,9 +10,9 @@ They are the easiest to check, just hover over a link and see if the link leads 
 
 Remember that this script does not enlarge tiny urls, if the tweeter has posted a link that was minified this script won't change it. This script just removes the Twitter tracking.
 
-## Checking Facebook & Slack
+## Checking Facebook
 
-Facebook is trickier, they do a lot of crap to make sure you are fooled to think you are going directly to the link when in fact they are first tracking you. Slack uses a similar method.
+Facebook is trickier, they do a lot of crap to make sure you are fooled to think you are going directly to the link when in fact they are first tracking you.
 
 To check you need to right-click a link and click on an option called "Inspect", this will open a box in your browser where you can check the element. If it's not working you should see something like this:
 
@@ -25,3 +25,11 @@ When working you won't see anything called `onclick` or `onmouseover` or anythin
 ```html
 <a class="_2kcr" href="http://www.simutrans.com/" target="_blank" rel="nofollow">http://www.simutrans.com/</a>
 ```
+
+## Checking Slack
+
+Slack also tries to fool you very hard. When you hover the links they change to the real url, but when you click on them they change to their tracker.
+
+Anyway it's easy to check if TrueLinks is working on Slack, just click down on the link but don't release the mouse button. You'll see that the url changes to `slack-redir`. Just drag the url around to cancel the action then.
+
+Or you can right-click on the link and click on an option called "Inspect" in most browsers. Take your mouse away from the link and if don't see the real url inside the highlighted line then it's not working.
